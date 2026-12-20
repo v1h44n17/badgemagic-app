@@ -15,7 +15,7 @@ import 'package:badgemagic/providers/saved_badge_provider.dart';
 import 'package:badgemagic/view/widgets/common_scaffold_widget.dart';
 import 'package:badgemagic/view/widgets/saved_badge_listview.dart';
 import 'package:badgemagic/view/widgets/animated_badge.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -221,14 +221,14 @@ class _SaveBadgeScreenState extends State<SaveBadgeScreen> {
                       height: 20.h,
                     ),
                     Text(
-                      'No saved badges !',
+                      l10n.noSavedBadges,
                       style: TextStyle(
                         color: colorOnSurface,
                         fontSize: 20.sp,
                       ),
                     ),
                     Text(
-                      'Looks like there are no saved badges yet.',
+                      l10n.noSavedBadgesMessage,
                       style: TextStyle(
                         color: colorOnSurface,
                         fontSize: 14.sp,

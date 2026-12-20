@@ -7,7 +7,7 @@ import 'package:badgemagic/view/widgets/gifview.dart';
 import 'package:get_it/get_it.dart';
 import 'package:badgemagic/view/widgets/animation_container.dart';
 import 'package:badgemagic/view/widgets/effects_container.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:provider/provider.dart';
 
@@ -137,11 +137,11 @@ class AnimationGridContent extends StatelessWidget {
     final items = <(String, Widget)>[
       for (final gif in presetGifs)
         (
-          gif['label']!,
+          localizedGifLabel(l10n, gif['path']!),
           GifAniContainer(
             key: ValueKey('gif_${gif['path']}'),
             assetPath: gif['path']!,
-            label: gif['label']!,
+            label: localizedGifLabel(l10n, gif['path']!),
             selectedGifPath: selectedGifPath,
             onTap: () => onGifSelected?.call(gif['path']!),
           ),
